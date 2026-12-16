@@ -1,0 +1,27 @@
+{
+  "name": "swap-text",
+  "version": "0.1.0",
+  "description": "button and link labels that rise into place when they change, with a width tween for react",
+  "license": "MIT",
+  "author": "1styeqq",
+  "type": "module",
+  "main": "src/index.js",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1styeqq/swap-text.git"
+  },
+  "keywords": [
+    "react",
+    "gsap",
+    "animation"
+  ],
+  "peerDependencies": {
+    "react": ">=18",
+    "gsap": ">=3.12"
+  }
+}
